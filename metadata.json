@@ -1,0 +1,6 @@
+{
+  "name": "VASTRA",
+  "description": "30-minute express apparel delivery — shirts, t-shirts, jeans, trousers, and ethnic wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
